@@ -1,0 +1,27 @@
+.shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: #edf1f7;
+}
+
+.mainArea {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.pageContent {
+  flex: 1;
+  padding: 1.5rem 1.75rem 2rem;
+}
+
+@media (max-width: 980px) {
+  .shell {
+    display: block;
+  }
+
+  .pageContent {
+    padding: 1rem;
+  }
+}

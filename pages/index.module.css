@@ -1,0 +1,188 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: radial-gradient(circle at top, rgba(8, 25, 56, 0.15), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(255, 204, 0, 0.12), transparent 32%),
+    #f4efe6;
+}
+
+.card {
+  width: min(100%, 560px);
+  background: #ffffff;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.12);
+}
+
+.hero {
+  background: linear-gradient(180deg, #051c3e 0%, #0f2f58 100%);
+  padding: 2.2rem 2rem 1.7rem;
+  text-align: center;
+}
+
+.brand {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.subtitle {
+  margin: 0.75rem auto 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.content {
+  padding: 2rem;
+}
+
+.header h1 {
+  margin: 0;
+  color: #111827;
+  font-size: clamp(1.8rem, 2.4vw, 2.2rem);
+}
+
+.header p {
+  margin: 0.9rem 0 0;
+  color: #54607a;
+  font-size: 1rem;
+}
+
+.form {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: #4b5568;
+}
+
+.field span {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.field input {
+  width: 100%;
+  border: 1px solid #d8d8d8;
+  border-radius: 14px;
+  padding: 1rem 1rem;
+  background: #fbfaf8;
+  color: #111827;
+  font-size: 0.99rem;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #1e4e8a;
+  box-shadow: 0 0 0 3px rgba(30, 78, 138, 0.12);
+}
+
+.signInButton {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 1rem;
+  background: #0f2f58;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signInButton:hover {
+  background: #08203b;
+}
+
+.demoCard {
+  margin-top: 1.75rem;
+  border-radius: 20px;
+  border: 1px solid #e7dfd4;
+  background: #f8f4ed;
+  overflow: hidden;
+}
+
+.demoHeader {
+  padding: 1rem 1.25rem;
+  background: rgba(18, 42, 78, 0.06);
+  color: #8e7d53;
+  font-size: 0.81rem;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+
+.demoList {
+  list-style: none;
+  margin: 0;
+  padding: 0.9rem 1rem 1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.demoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: white;
+  border: 1px solid #ece7dd;
+}
+
+.demoName {
+  margin: 0;
+  font-weight: 700;
+  color: #111827;
+}
+
+.demoDesc {
+  margin: 0.3rem 0 0;
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.demoUseButton {
+  border: 1px solid #f2d99e;
+  background: #fff6e3;
+  color: #8f6b1f;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.demoUseButton:hover {
+  background: #fff3cc;
+}
+
+.footer {
+  margin-top: 1.75rem;
+  color: #7b7f8a;
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .card {
+    border-radius: 22px;
+  }
+
+  .hero {
+    padding: 1.75rem 1.5rem 1.3rem;
+  }
+
+  .content {
+    padding: 1.5rem;
+  }
+}

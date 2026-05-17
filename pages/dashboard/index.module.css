@@ -1,0 +1,413 @@
+﻿/* ============================================================
+   AUM Sol Corp — PMS Dashboard Page CSS Module
+   ============================================================ */
+
+/* ---------- CSS Variables (scoped) ---------- */
+.page {
+  --navy: #0d1b2a;
+  --navy-2: #1b263b;
+  --gold: #c9a961;
+  --gold-soft: #e5d3a3;
+  --cream: #faf7f0;
+  --paper: #ffffff;
+  --line: #e6e1d5;
+  --ink: #1a1a1a;
+  --muted: #6b6b6b;
+  --green: #2d6a4f;
+  --amber: #b8860b;
+  --red: #a4161a;
+  --shadow: 0 1px 2px rgba(13, 27, 42, 0.04), 0 8px 24px rgba(13, 27, 42, 0.06);
+}
+
+/* ---------- Hero Banner ---------- */
+.heroBanner {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1a2c44 60%, #213759 100%);
+  border-radius: 14px;
+  padding: 28px 32px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  color: var(--cream);
+  box-shadow: 0 6px 22px rgba(13, 27, 42, 0.18);
+  border: 1px solid rgba(201, 169, 97, 0.22);
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBanner::before {
+  content: '';
+  position: absolute;
+  right: -40px;
+  top: -40px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 169, 97, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroLogo {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  background: linear-gradient(135deg, #0d1b2a, #1a2c44);
+  display: grid;
+  place-items: center;
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.heroText {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.heroTag {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.heroText h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  color: var(--cream);
+  margin: 0 0 6px 0;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.heroSub {
+  font-size: 13px;
+  color: rgba(250, 247, 240, 0.78);
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Page Header ---------- */
+.pageHeader {
+  margin-bottom: 24px;
+}
+
+.breadcrumb {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.pageTitle {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pageTitle small {
+  font-size: 13px;
+  color: var(--muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+/* ---------- Stats Grid ---------- */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.stat {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.stat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(13, 27, 42, 0.1);
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.statValue {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.statValue.amber { color: var(--amber); }
+.statValue.green { color: var(--green); }
+.statValue.red { color: var(--red); }
+
+.statTrend {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.cardTitle {
+  font-family: 'Fraunces', serif;
+  font-size: 18px;
+  color: var(--navy);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cardAccent {
+  width: 4px;
+  height: 18px;
+  background: var(--gold);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* ---------- Quick Actions ---------- */
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.quickAction {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  width: 100%;
+  font-family: inherit;
+}
+
+.quickAction:hover {
+  background: var(--paper);
+  border-color: var(--gold);
+  box-shadow: 0 4px 12px rgba(201, 169, 97, 0.15);
+  transform: translateY(-1px);
+}
+
+.qaIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--navy), var(--navy-2));
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.qaTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 0 0 2px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.qaDesc {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.phaseChip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, rgba(201, 169, 97, 0.18), rgba(201, 169, 97, 0.05));
+  color: var(--gold);
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+/* ---------- Table ---------- */
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  background: var(--paper);
+}
+
+.dataTable th {
+  background: var(--navy);
+  color: var(--cream);
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dataTable td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable tr:hover td {
+  background: var(--cream);
+}
+
+.emptyRow {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- Badges ---------- */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.badgeOpen { background: rgba(184, 134, 11, 0.12); color: var(--amber); }
+.badgeProgress { background: rgba(13, 27, 42, 0.08); color: var(--navy-2); }
+.badgeClosed, .badgeCompleted, .badgePaid { background: rgba(45, 106, 79, 0.12); color: var(--green); }
+.badgeCancelled, .badgeExpired { background: rgba(164, 22, 26, 0.1); color: var(--red); }
+.badgeActive { background: rgba(45, 106, 79, 0.12); color: var(--green); }
+.badgePending, .badgePartial { background: rgba(201, 169, 97, 0.15); color: #9a7c3a; }
+
+/* ---------- Customer Welcome ---------- */
+.custWelcome {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: var(--cream);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.cwAvatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-soft) 100%);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cwWelcome h2 {
+  color: var(--cream);
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  margin: 0 0 4px 0;
+}
+
+.cwMeta {
+  color: var(--gold-soft);
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .heroBanner {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px;
+  }
+
+  .heroText h2 {
+    font-size: 20px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quickActions {
+    grid-template-columns: 1fr;
+  }
+
+  .pageTitle {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
